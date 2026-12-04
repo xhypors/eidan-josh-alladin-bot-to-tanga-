@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "ayawyaw.aternos.me:28047",
+    "port": 28047,
     "version": "",
     "try-creative": false
   },
